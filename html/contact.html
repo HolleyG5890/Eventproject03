@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width initial-scale=1.0" />
+    <title>Art Exbitant</title>
+    <link rel="stylesheet" href="/style/style.css" />
+    <link rel="stylesheet" href="/style/contact.css" />
+  </head>
+  <body>
+    <div class="header">
+      <img class="icon" src="/picture/art_logo.webp" alt="alternative image" />
+      <h1 class="logo">Wiley Arts</h1>
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="menu-icon">&#9776;</label>
+      <nav class="navbar">
+        <ul class="nav">
+          <li class="links"><a href="home.html">Home</a></li>
+          <li class="links"><a href="events.html">Events</a></li>
+          <li class="links"><a href="location.html">Location</a></li>
+          <li class="links"><a href="menu.html">Menu</a></li>
+          <li class="links"><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <main class="content">
+      <img class="note" src="/picture/notebook.webp" alt="alternative image" />
+      <div class="text-body">
+        <h2 class="title">Contact Us!</h2>
+        <p class="text">Please fill out the form below to recieve updates</p>
+      </div>
+    </main>
+    <aside class="sidebar">
+      <div class="form">
+        <form action="/summitsucess" method="post">
+          <feildset class="info">
+            <legend class="personal">Personalia:</legend>
+            <div class="entry">
+              <label for="fname">First name:</label><br />
+              <input
+                type="text"
+                id="fname"
+                name="fname"
+                placeholder="Maria"
+                required
+              /><br />
+            </div>
+            <div class="entry">
+              <label for="lname">Last name:</label><br />
+              <input
+                type="text"
+                id="lname"
+                name="lname"
+                placeholder="Wang"
+                required
+              /><br />
+            </div>
+            <div class="entry">
+              <label for="email">Eamil:</label><br />
+              <input
+                type="text"
+                id="email"
+                name="email"
+                placeholder="Maria@email.com"
+                required
+              /><br />
+            </div>
+            <div class="entry">
+              <label for="birthdate" class="break">Birthdate:</label><br />
+              <input type="date" name="birthdate" required /><br />
+            </div>
+            <legend class="additional">Additional:</legend>
+            <div class="hobbies">
+              <div class="entry">Favorate Hobbies:<br /></div>
+              <div class="entry">
+                <input
+                  type="checkbox"
+                  id="reading"
+                  name="hobbies"
+                  value="reading"
+                />
+                <label for="reading">Reading</label><br />
+              </div>
+              <div class="entry">
+                <input
+                  type="checkbox"
+                  id="drawing"
+                  name="hobbies"
+                  value="drawing"
+                />
+                <label for="drawing">Drawing</label><br />
+              </div>
+              <div class="entry">
+                <input
+                  type="checkbox"
+                  id="paint"
+                  name="hobbies"
+                  value="paint"
+                />
+                <label for="paint">Painting</label><br />
+              </div>
+              <div class="entry">
+                <input
+                  type="checkbox"
+                  id="photo"
+                  name="hobbies"
+                  value="photo"
+                />
+                <label for="photo">Photography</label><br />
+              </div>
+              <div class="entry">
+                <input
+                  type="checkbox"
+                  id="anime"
+                  name="hobbies"
+                  value="anime"
+                />
+                <label for="anime">Animation</label><br />
+              </div>
+              <div class="entry">
+                <input
+                  type="checkbox"
+                  id="graphic"
+                  name="hobbies"
+                  value="graphic"
+                />
+                <label for="graphic">Graphic design</label><br />
+              </div>
+            </div>
+            <label for="comments">How did you get into your hobbies?</label
+            ><br />
+            <textarea
+              id="comments"
+              name="comments"
+              rows="6"
+              cols="50"
+            ></textarea
+            ><br />
+            <legend class="artists">Before you go...</legend>
+            <div class="entry">
+              <label for="quest1"
+                >Are you intrested in showing us your photos?</label
+              ><br />
+              <input type="radio" id="yes" name="intrest" />
+              <label for="yes">Yes!</label>
+              <input type="radio" id="no" name="intrest" />
+              <label for="no">No</label><br />
+            </div>
+            <div class="entry">
+              <label for="quest2">What is your current experience level?</label
+              ><br />
+            </div>
+            <input type="radio" id="1" name="experience" />
+            <label for="1">1 year or less</label><br />
+            <input type="radio" id="2" name="experience" />
+            <label for="2">2 years</label><br />
+            <input type="radio" id="3" name="experience" />
+            <label for="2">3+ years</label><br />
+            <div class="entry">
+              <input type="submit" value="Submit" />
+            </div>
+            <div class="entry">
+              <input type="reset" value="Reset" />
+            </div>
+          </feildset>
+        </form>
+        <footer class="footer">
+          <p class="copyright">Copyright 2018-2025. All rights reserved.</p>
+        </footer>
+      </div>
+    </aside>
+  </body>
+</html>

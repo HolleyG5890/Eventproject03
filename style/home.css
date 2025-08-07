@@ -1,0 +1,20 @@
+.text-body{
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  margin: auto;
+  padding: 20px; 
+  background-color:rgb(218, 209, 226);
+}
+.sext{
+    width: 60%;
+    max-width: 500px;
+    margin: 10px 30%
+}
+.title{
+    margin: 10px 0;
+}
+.text{
+    margin: 5px;
+    text-align: justify;
+}

@@ -1,0 +1,38 @@
+.text-body{
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  margin: auto;
+  padding: 20px; 
+  margin-bottom: 10px;
+  background-color:rgb(218, 209, 226);
+}
+.note{
+    margin-left: 40%;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    margin-left: 30%;
+    align-items: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: lightblue;
+    padding: 5px;
+    width: 40%;
+    border-radius: 5px;
+}
+.personal{
+    padding: 10px;
+    margin: 10px;
+}
+.additional{
+    padding: 10px;
+    margin: 10px;
+}
+.artists{
+    padding: 10px;
+    margin: 10px;
+}
+.entry{
+    margin: 10px;
+}
